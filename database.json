@@ -519,12 +519,12 @@
             {
                 "name": "2200m",
                 "file": "TAS22.tas",
-                "frames": 106
+                "frames": 105
             },
             {
                 "name": "2300m",
                 "file": "TAS23.tas",
-                "frames": 127
+                "frames": 102
             },
             {
                 "name": "2400m",
@@ -534,7 +534,7 @@
             {
                 "name": "2500m",
                 "file": "TAS25.tas",
-                "frames": 95
+                "frames": 94
             },
             {
                 "name": "2600m",
@@ -787,7 +787,7 @@
             {
                 "name": "100m",
                 "file": "TAS1.tas",
-                "frames": 260,
+                "frames": 258,
                 "jumps": 0
             },
             {
@@ -829,7 +829,7 @@
             {
                 "name": "800m",
                 "file": "TAS8.tas",
-                "frames": 165,
+                "frames": 163,
                 "jumps": 0
             },
             {
@@ -859,19 +859,19 @@
             {
                 "name": "1300m",
                 "file": "TAS13.tas",
-                "frames": 139,
+                "frames": 138,
                 "jumps": 1
             },
             {
                 "name": "1400m",
                 "file": "TAS14.tas",
-                "frames": 86,
+                "frames": 85,
                 "jumps": 1
             },
             {
                 "name": "1500m",
                 "file": "TAS15.tas",
-                "frames": 245,
+                "frames": 242,
                 "jumps": 0
             },
             {
@@ -883,7 +883,7 @@
             {
                 "name": "1700m",
                 "file": "TAS17.tas",
-                "frames": 71,
+                "frames": 69,
                 "jumps": 2
             },
             {
@@ -901,7 +901,7 @@
             {
                 "name": "2000m",
                 "file": "TAS20.tas",
-                "frames": 108,
+                "frames": 106,
                 "jumps": 0
             },
             {
@@ -913,7 +913,7 @@
             {
                 "name": "2200m",
                 "file": "TAS22.tas",
-                "frames": 130,
+                "frames": 129,
                 "jumps": 0
             },
             {
